@@ -45,7 +45,7 @@ async function getLatest() {
   for (const y of years) {
     const directories = [
       `crank${y}`,
-      `matches${y}`,
+      // `matches${y}`,
       `cpts${y}`,
       `prizemoney${y}`,
       `contrib${y}`,
